@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: #e8ebf0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input {
+    margin: 8px 0;
+    padding: 10px;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px;
+    cursor: pointer;
+    background: black;
+    color: white;
+    border: none;
+}
